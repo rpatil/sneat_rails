@@ -1,0 +1,22 @@
+{
+  "name": "sneat_rails",
+  "version": "1.0.0",
+  "description": "Short description and motivation.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.8",
+    "esbuild": "^0.28.0",
+    "jquery": "^4.0.0"
+  }
+}

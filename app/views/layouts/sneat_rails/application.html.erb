@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sneat Rails</title>
+
+  <%= csrf_meta_tags %>
+  <%= csp_meta_tag %>
+
+  <%= stylesheet_link_tag "sneat_rails/sneat" %>
+
+  <%= stylesheet_link_tag "sneat_rails/application", "data-turbo-track": "reload" %>
+<%= javascript_include_tag "sneat_rails/sneat", defer: true %>
+</head>
+
+<body>
+
+  <%= render "sneat_rails/shared/sidebar" %>
+
+  <div class="layout-page">
+
+    <%= render "sneat_rails/shared/navbar" %>
+
+    <div class="content-wrapper">
+      <%= yield %>
+    </div>
+
+  </div>
+
+</body>
+</html>
